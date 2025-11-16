@@ -7,8 +7,8 @@ function Header() {
         navigate("/trip");
     }
     return (
-        <div className='border h-[600px] flex bg-green-600 '>
-            <div className='border flex flex-col justify-center items-center flex-1 gap-8'>
+        <div className='h-[600px] flex bg-amber-600 '>
+            <div className='flex flex-col justify-center items-center flex-1 gap-8'>
                 <p className='text-5xl text-white font-semibold'>Manage your expenses <br /> With ExpenseTracker</p>
                 <div className='flex items-center gap-3 text-white text-lg font-light'>
                     <p>Plan Smart, Spend Smart – Your Trip Expense Companion</p>
@@ -17,7 +17,7 @@ function Header() {
             </div>
 
 
-            <div className='border flex justify-center items-center flex-1'><img src={headerLogo} /></div>
+            <div className='flex justify-center items-center flex-1'><img src={headerLogo} /></div>
         </div>
     )
 }

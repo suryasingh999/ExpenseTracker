@@ -27,25 +27,26 @@ function Trip() {
         navigate(`/expenses?tripId=${id}`);
     }
     return (
-        <div className='h-[600px] bg-green-600'>
-            <div className='p-5 flex justify-center text-white text-4xl'>
-                <p className=''>Trip Details</p>
+        <div className='min-h-[90vh] bg-amber-600 p-6'>
+            <div className='p-5 flex justify-center text-white text-4xl font-bold tracking-wide'>
+                <p>Trip Details</p>
             </div>
+
             <div className='flex gap-4 justify-center p-7'>
-                <input className='w-[800px] px-2 py-2 placeholder-gray-400 rounded-lg border border-gray-300 bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-blue-500' value={newTrip} onChange={(e) => setNewTrip(e.target.value)} type="text" placeholder="Track new trip's expense" />
-                <button onClick={addTrip} className='border rounded-lg p-2 hover:bg-blue-400 focus:outline-none hover:ring-2 hover:ring-blue-500'>Add</button>
+                <input className='w-[800px] px-4 py-3 placeholder-gray-400 rounded-lg border border-gray-400 bg-gray-800 text-white font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 shadow-inner' value={newTrip} onChange={(e) => setNewTrip(e.target.value)} type="text" placeholder="Track new trip's expense"/>
+                <button onClick={addTrip} className='bg-blue-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-blue-600 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400 transition-all'> Add</button>
             </div>
 
             <div className='mt-5'>
                 <div>
-                    <p className='text-center text-lg'>Previous trip details</p>
+                    <p className='text-center text-lg font-medium text-white mb-2'>Previous trip details</p>
                 </div>
                 <div>
                     <ul className='flex flex-col gap-4 p-4 m-auto w-[750px]'>
                         {trips.map(t => (
-                            <li key={t.id} className='flex justify-between items-center bg-white p-3 rounded-lg shadow-md'>
-                                <span onClick={() => expenses(t.id)} className='cursor-pointer'>{t.name}</span>
-                                <button onClick={() => removeTrip(t.id)} className='bg-red-400 p-1 rounded'>Delete</button>
+                            <li key={t.id} className='flex justify-between items-center bg-white p-4 rounded-lg shadow-lg hover:shadow-xl transition-shadow'>
+                                <span onClick={() => expenses(t.id)} className='cursor-pointer font-medium text-gray-800 hover:text-blue-600 transition-colors'>{t.name}</span>
+                                <button onClick={() => removeTrip(t.id)} className='bg-red-500 text-white px-3 py-1 rounded-lg hover:bg-red-600 hover:shadow-md transition-all'>Delete</button>
                             </li>
                         ))}
                     </ul>
@@ -55,4 +56,4 @@ function Trip() {
     )
 }
 
-export default Trip
+export default Trip;

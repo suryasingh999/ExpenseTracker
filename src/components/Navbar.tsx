@@ -9,7 +9,7 @@ function Navbar() {
         navigate("/");
     }
     return (
-        <div className='flex border h-[80px]'>
+        <div className='flex h-[80px] bg-gradient-to-r from-green-400 via-blue-400 to-purple-500'>
             <div onClick={home} className='flex gap-2 items-center p-5 hover:cursor-pointer'>
                 <span><img className='h-12' src={companyLogo} alt="Company Logo" /></span>
                 <span><p className='text-lg '>ExpenseTracker</p></span>
